@@ -99,7 +99,7 @@ const nombreTema = computed(() => temas[temaActivo.value].nombre)
     <!-- Encabezado centrado: marca + selector de tema -->
     <div class="w-full max-w-3xl sm:max-w-4xl flex flex-col items-center gap-3 sm:gap-4 animate-fade-in">
       <h1 class="font-display text-lg sm:text-xl font-semibold text-brand-600 dark:text-brand-200 flex items-center gap-1.5">
-        <span class="text-xl sm:text-2xl">🧩</span> Mini Memory
+        <span class="text-xl sm:text-2xl">🧩</span> Memoriastly
       </h1>
 
       <div
